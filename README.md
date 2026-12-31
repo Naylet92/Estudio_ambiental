@@ -18,6 +18,11 @@ En este repositorio aparece el paso a paso del procesamiento de imágenes para r
 
 **Nota:** Al reubicar el archivo en otra carpeta en GitHub o renombrar, para posibilidad de abrirlo en Colab sin necesidad de una descarga manual a Google Drive se requiere actualizar la ruta en Colba Bage en la parte superior del archivo .ipynb
 
+### Versiones
+* **Version 1** - ensayos iniciales
+* **Version 2** - resultados verano 2026 con rectangulos de recorte preliminares
+* **Version 3** - datos con areas de estudio 2026.12 extendidos a 5 km o 10 km para lograr la representividad de calses y prevalencia no sesgada
+
 ### Nomenclatura de archivos (AAA - código de área):
 * **AAA_plantilla.ipynb** - plantilla con definiciones de area de estudio y rectangulo envolvente BBOX en cada caso
 * **AAA_L_20XX.ipynb** - seleccion y preprocesamienot de datos Landsat por fecha
